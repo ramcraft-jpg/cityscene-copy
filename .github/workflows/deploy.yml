@@ -72,18 +72,6 @@ jobs:
           strip_components: 1
           overwrite: true
 
-      - name: Copy Nginx config to EC2
-        uses: appleboy/scp-action@v0.1.7
-        with:
-          host: ${{ secrets.DEPLOY_HOST }}
-          username: ${{ secrets.DEPLOY_USER }}
-          key: ${{ secrets.DEPLOY_SSH_KEY }}
-          port: ${{ secrets.DEPLOY_PORT || 22 }}
-          source: "cityscene-frontend/nginx.conf"
-          target: "/tmp/citysceneglobal-nginx.conf"
-          strip_components: 2
-          overwrite: true
-
       - name: Deploy backend & reload Nginx
         uses: appleboy/ssh-action@v1.2.2
         with:
@@ -110,7 +98,8 @@ jobs:
             docker compose ps
 
             # --- Deploy Nginx Config ---
-            sudo cp /tmp/citysceneglobal-nginx.conf /etc/nginx/sites-available/citysceneglobal.com
+            sudo rm -rf /tmp/citysceneglobal-nginx.conf
+            sudo cp /opt/apps/citysceneglobal-website/app/cityscene-frontend/nginx.conf /etc/nginx/sites-available/citysceneglobal.com
             sudo ln -sf /etc/nginx/sites-available/citysceneglobal.com /etc/nginx/sites-enabled/citysceneglobal.com
             sudo nginx -t
             sudo systemctl reload nginx
