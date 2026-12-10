@@ -97,11 +97,11 @@ jobs:
 
             docker compose ps
 
-            # --- Deploy Nginx Config ---
-            sudo rm -rf /tmp/citysceneglobal-nginx.conf
-            sudo cp /opt/apps/citysceneglobal-website/app/cityscene-frontend/nginx.conf /etc/nginx/sites-available/citysceneglobal.com
-            sudo ln -sf /etc/nginx/sites-available/citysceneglobal.com /etc/nginx/sites-enabled/citysceneglobal.com
-            sudo nginx -t
-            sudo systemctl reload nginx
+            # Remove broken nginx site symlink left by previous run if its SSL cert path does not exist on this host
+            if [ -L /etc/nginx/sites-enabled/citysceneglobal.com ] && [ ! -f /etc/letsencrypt/live/citysceneglobal.com/fullchain.pem ]; then
+              if grep -q "/etc/letsencrypt/live/citysceneglobal.com/fullchain.pem" /etc/nginx/sites-enabled/citysceneglobal.com 2>/dev/null; then
+                sudo rm -f /etc/nginx/sites-enabled/citysceneglobal.com
+              fi
+            fi
 
-            echo "✅ Deployment complete — backend + frontend + nginx reloaded"
+            echo "✅ Deployment complete — backend + frontend deployed"
