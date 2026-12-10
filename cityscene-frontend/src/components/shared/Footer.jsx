@@ -111,9 +111,9 @@ export default function Footer() {
 
               <div className="flex items-center space-x-5 pt-4 text-white">
                 <a
-                  href="https://linkedin.com"
+                  href="https://www.linkedin.com/company/citysceneglobal/"
                   target="_blank"
-                  rel="noreferrer"
+                  rel="noopener noreferrer"
                   className="hover:text-gray-300 transition-colors"
                   aria-label="LinkedIn"
                 >
@@ -122,9 +122,9 @@ export default function Footer() {
                   </svg>
                 </a>
                 <a
-                  href="https://instagram.com"
+                  href="https://www.instagram.com/citysceneglobal?jplx=MXFjNWIrNmtmamx2dQ=="
                   target="_blank"
-                  rel="noreferrer"
+                  rel="noopener noreferrer"
                   className="hover:text-gray-300 transition-colors"
                   aria-label="Instagram"
                 >
@@ -133,9 +133,9 @@ export default function Footer() {
                   </svg>
                 </a>
                 <a
-                  href="https://facebook.com"
+                  href="https://www.facebook.com/share/1GBZL6dQEk/"
                   target="_blank"
-                  rel="noreferrer"
+                  rel="noopener noreferrer"
                   className="hover:text-gray-300 transition-colors"
                   aria-label="Facebook"
                 >

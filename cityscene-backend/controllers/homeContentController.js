@@ -98,6 +98,8 @@ export const defaultHomeContent = {
     badge: 'Partnering For Growth',
     heading: 'Our Commitment',
     paragraph: 'We empower organizations through long-term technical partnership, transparent project management, and enterprise-grade SLA reliability.',
+    buttonText: 'Learn More',
+    buttonLink: '/about',
     cards: [
       { title: 'Innovation Driven', desc: 'Cutting-edge software solutions engineered with scalable modern architecture.' },
       { title: 'Client Centric', desc: 'Tailored development aligns strictly with your unique business KPIs.' },
@@ -160,6 +162,24 @@ export const defaultHomeContent = {
 };
 
 /**
+ * Rewrite stale staging.citysceneglobal.com URLs in stored content to production URLs.
+ */
+const sanitizeStagingUrls = (value) => {
+  if (typeof value === 'string') {
+    return value.replace(/https?:\/\/staging\.citysceneglobal\.com/gi, 'https://citysceneglobal.com');
+  }
+  if (Array.isArray(value)) {
+    return value.map(sanitizeStagingUrls);
+  }
+  if (value && typeof value === 'object') {
+    return Object.fromEntries(
+      Object.entries(value).map(([k, v]) => [k, sanitizeStagingUrls(v)])
+    );
+  }
+  return value;
+};
+
+/**
  * Ensure default home content sections are seeded in MySQL database
  */
 const ensureSeedHomeContent = async () => {
@@ -189,7 +209,7 @@ export const getAllHomeContent = async (req, res) => {
 
     const dbContent = {};
     rows.forEach(r => {
-      dbContent[r.section] = r.content;
+      dbContent[r.section] = sanitizeStagingUrls(r.content);
     });
 
     const contentMap = { ...defaultHomeContent, ...dbContent };
@@ -219,7 +239,7 @@ export const getHomeSectionContent = async (req, res) => {
     const { section } = req.params;
 
     const record = await HomeContent.findOne({ where: { section } });
-    const content = record ? record.content : (defaultHomeContent[section] || {});
+    const content = record ? sanitizeStagingUrls(record.content) : (defaultHomeContent[section] || {});
 
     return res.status(200).json({
       success: true,

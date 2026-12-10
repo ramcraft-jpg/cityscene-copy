@@ -14,7 +14,20 @@ const defaultCommitmentData = {
   posterSrc: '',
   posterFallback: '',
   buttonText: 'Learn More',
-  buttonLink: '/services'
+  buttonLink: '/about'
+};
+
+/**
+ * Normalize internal CityScene links so staging URLs resolve cleanly to the active site's route.
+ */
+const normalizeCommitmentLink = (link) => {
+  if (!link || typeof link !== 'string') return '/about';
+  const trimmed = link.trim();
+  const internalMatch = trimmed.match(/^https?:\/\/(?:www\.)?(?:staging\.)?citysceneglobal\.com(\/.*)?$/i);
+  if (internalMatch) {
+    return internalMatch[1] || '/';
+  }
+  return trimmed;
 };
 
 export default function HomeCommitmentSection() {
@@ -106,7 +119,7 @@ export default function HomeCommitmentSection() {
 
         <div className="pt-2">
           <Link
-            to={activeData.buttonLink || '/services'}
+            to={normalizeCommitmentLink(activeData.buttonLink)}
             className="inline-block px-7 py-3 text-base font-bold bg-white text-black hover:bg-black hover:text-white border-2 border-black rounded-full transition-all duration-300 shadow-lg"
           >
             {activeData.buttonText || defaultCommitmentData.buttonText}
