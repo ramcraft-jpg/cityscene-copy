@@ -1,0 +1,59 @@
+# CityScene Global
+
+> CityScene Global Private Limited is an IT company delivering custom IT, CRM and ERP software, web and mobile development, AI solutions and digital marketing across Jaipur (India) and Dubai (UAE).
+
+## About Us
+
+CityScene Global Private Limited provides technology solutions to businesses in India and the UAE, including custom software, AI, automation, blockchain and digital marketing.
+
+- [About CityScene Global](https://citysceneglobal.com/about)
+
+## Contact Us
+
+- Address: S.P Tower, 150, Sirsi Road, Jaipur, Rajasthan, India
+- Phone (India): +91 7689999377
+- Phone (UAE): +971 528225509
+- Email: info@citysceneglobal.com
+- [Contact page](https://citysceneglobal.com/contact)
+- [Facebook](https://www.facebook.com/share/1GBZL6dQEk/)
+- [Instagram](https://www.instagram.com/citysceneglobal)
+- [LinkedIn](https://www.linkedin.com/company/citysceneglobal/)
+
+## Main pages
+
+- [Home](https://citysceneglobal.com/): Company overview
+- [Services](https://citysceneglobal.com/services): All services
+- [Portfolio](https://citysceneglobal.com/portfolio): Projects
+- [Blog](https://citysceneglobal.com/blog): Articles
+- [Career](https://citysceneglobal.com/career): Career opportunities
+
+## Services
+
+- [AI and Machine Learning](https://citysceneglobal.com/services/ai-machine-learning): AI solutions, chatbots and predictive analytics
+- [AI Scope Evaluation](https://citysceneglobal.com/services/ai-scope-evaluation): Study of where and how AI can be used
+- [Blockchain Development](https://citysceneglobal.com/services/blockchain-development): Blockchain-based solutions
+- [Business Research with AI](https://citysceneglobal.com/services/business-research-ai): Research projects supported by AI
+- [Custom Software Development](https://citysceneglobal.com/services/custom-software-development): Software built for specific business needs
+- [Digital Marketing](https://citysceneglobal.com/services/digital-marketing): Online marketing services
+- [IT Consulting](https://citysceneglobal.com/services/it-consulting): Technology advice for businesses
+- [Mobile App Development](https://citysceneglobal.com/services/mobile-app-development): Apps for mobile devices
+- [Robotics and Automation](https://citysceneglobal.com/services/robotics-automation): Robotics and process automation
+- [Software Testing and QA](https://citysceneglobal.com/services/software-testing-qa): Testing and quality assurance
+- [UI/UX Design](https://citysceneglobal.com/services/ui-ux-design): Interface and user experience design
+- [Web Development](https://citysceneglobal.com/services/web-development): Websites and web applications
+
+## Portfolio
+
+- [AutiTrack Pro](https://citysceneglobal.com/portfolio/autitrack-pro)
+- [FleetPro](https://citysceneglobal.com/portfolio/fleetpro)
+- [HealthConnect](https://citysceneglobal.com/portfolio/healthconnect)
+- [PowerPortal](https://citysceneglobal.com/portfolio/powerportal)
+- [ProcuraOne](https://citysceneglobal.com/portfolio/procuraone)
+- [SolarCare](https://citysceneglobal.com/portfolio/solarcare)
+- [SolarSync](https://citysceneglobal.com/portfolio/solarsync)
+
+## Blog
+
+- [How to leverage AI to grow your business](https://citysceneglobal.com/blog/how-to-leverage-artificial-intelligence-to-grow-your-business)
+- [How to optimize your website for voice search and AI assistants](https://citysceneglobal.com/blog/how-to-optimize-your-website-for-voice-search-ai-assistants)
+- [The future of web app development: trends to watch in 2025](https://citysceneglobal.com/blog/the-future-of-web-app-development-trends-to-watch-in-2025)

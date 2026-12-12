@@ -1,9 +1,18 @@
-User-agent: *
-Allow: /
-
-# Disallow admin routes from being indexed
-Disallow: /admin/
+# AI crawlers: allowed, except admin
+User-agent: GPTBot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: Google-Extended
+User-agent: meta-externalagent
 Disallow: /admin
 
-# Sitemap location
+# All other bots
+User-agent: *
+Disallow: /admin
+
 Sitemap: https://citysceneglobal.com/sitemap.xml
